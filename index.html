@@ -1,18 +1,22 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>ChestGame</title>
+        <title>灰机</title>
         <meta charset="UTF-8">
-        <link rel="stylesheet" href="home.css">
-        <link rel="icon" href="favicon.jpg" type="image/jpeg">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
     </head>
     <body>
-        <div id="bk"></div>
-        <div id="bkd"></div>
-        <div id="title"></div>
-        <div id="cont">
-            <div class="but"><a href="airplane/main.html"><img src="airplane/plane.png" alt=""></a></div>
-            <div class="but"><a href="K/main.html"><img src="K/skin.png" alt=""></a></div>
+        <link rel="stylesheet" href="plane.css">
+        <canvas width="1920" height="1080" id="bk"></canvas>
+        <div id="cnt">
+            <p>SCORE:</p>
+            <p id="score">0</p>
+            <p>BOSS HP:</p>
+            <P id="bhp">0</P>
         </div>
+        <button id="mr"></button>
+        <button id="ml"></button>
+        <button id="st"></button>
+        <script type="module" src="main.js"></script>
     </body>
 </html>
